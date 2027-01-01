@@ -4,9 +4,6 @@ An educational web app that flags possible financial distress (bankruptcy) one y
 
 **Try it:** https://business-distress-predictor-813.streamlit.app
 
-<img src="app-form.png" width="350" alt="Input form">
-
-<img src="app-result.png" width="450" alt="Example warning">
 
 ## Research question
 
