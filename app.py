@@ -14,6 +14,7 @@ def load_model():
 model, columns, typical = load_model()
 
 st.title("Business Distress Predictor")
+st.write("An early warning tool that flags businesses that may be at risk, based on patterns in past company data.")
 st.write("Enter one year of figures, all in the same currency.")
 
 with st.form("figures"):
