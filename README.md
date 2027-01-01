@@ -42,4 +42,4 @@ How can historical financial data and machine learning be used to identify busin
 
 ## Use of AI
 
-The code and this description were written with help from Claude, an AI assistant.
+I built this project with help from Claude, an AI assistant, which wrote the code and drafted this description. I ran the analysis, tested the app and deployed it.
