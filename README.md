@@ -59,4 +59,6 @@ These are practice-test (cross-validation) results. The 10 ratios were chosen us
 
 ## Use of AI
 
-I built this project with help from Claude, an AI assistant, which wrote the code and drafted this description. I ran the analysis, tested the app and deployed it.
+## How I built this
+
+I built this with AI assistance: Claude wrote the code and drafted the text. I ran the analysis in Google Colab, made a prediction for the warning-horizon experiment, and deployed the app.
