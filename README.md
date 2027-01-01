@@ -31,6 +31,19 @@ How can historical financial data and machine learning be used to identify busin
 | Bankruptcies caught | 62 of 82 (76%) |
 | Non-bankrupt companies wrongly flagged | 124 of 1,100 (11%) |
 | Warnings that were correct | 62 of 186 (33%) |
+## Experiment: how far ahead can it warn?
+
+I predicted the model would catch more bankruptcies one year ahead than two or three years ahead.
+
+| How far ahead | Bankruptcies caught | False alarms |
+|---|---|---|
+| 1 year | 79% | 13% |
+| 2 years | 62% | 13% |
+| 3 years | 53% | 10% |
+
+The prediction was supported: fewer bankruptcies were caught further ahead. A possible reason is that warning signs are weaker earlier on, but this test does not prove it.
+
+These are practice-test (cross-validation) results. The 10 ratios were chosen using the one-year data, which may favor that result. The app itself only predicts one year ahead.
 
 ## Limits
 
