@@ -1,0 +1,45 @@
+# Business Distress Predictor
+
+An educational web app that flags possible financial distress (bankruptcy) one year ahead.
+
+**Try it:** https://business-distress-predictor-813.streamlit.app
+
+## Research question
+
+How can historical financial data and machine learning be used to identify businesses at risk of financial distress?
+
+## How it works
+
+1. You enter one year of business figures, plus last year's sales.
+2. The app calculates 10 financial ratios.
+3. A random forest model gives a score. A score of 0.10 or above raises a warning.
+
+## Data
+
+[Polish Companies Bankruptcy](https://archive.ics.uci.edu/dataset/365/polish+companies+bankruptcy+data), UCI Machine Learning Repository (CC BY 4.0). This project uses the 5th-year file: 5,910 records, 410 of them bankrupt. Blank values were filled with the middle value (median) of the learning data, and only 10 of the 64 ratios are kept.
+
+## Method
+
+- 80% of the data was used for learning and 20% was held back for a final test.
+- Logistic regression and random forest were compared using five-fold cross-validation (practice tests).
+- The warning line and the 10 ratios were chosen using the learning data only.
+
+## Results on the held-back data
+
+| Measure | Result |
+|---|---|
+| Bankruptcies caught | 62 of 82 (76%) |
+| Non-bankrupt companies wrongly flagged | 124 of 1,100 (11%) |
+| Warnings that were correct | 62 of 186 (33%) |
+
+## Limits
+
+- The data covers Polish manufacturers from about 2000 to 2013, not only small businesses.
+- It records bankruptcy, which is just one form of financial distress.
+- Most warnings are false alarms, and some bankruptcies are missed.
+- The "Things to review" list comes from simple rules, not from the model.
+- This is not financial advice.
+
+## Use of AI
+
+The code and this description were written with help from Claude, an AI assistant.
