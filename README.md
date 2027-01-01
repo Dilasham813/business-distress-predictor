@@ -57,8 +57,6 @@ These are practice-test (cross-validation) results. The 10 ratios were chosen us
 - The "Things to review" list comes from simple rules, not from the model.
 - This is not financial advice.
 
-## Use of AI
-
 ## How I built this
 
 I built this with AI assistance: Claude wrote the code and drafted the text. I ran the analysis in Google Colab, made a prediction for the warning-horizon experiment, and deployed the app.
